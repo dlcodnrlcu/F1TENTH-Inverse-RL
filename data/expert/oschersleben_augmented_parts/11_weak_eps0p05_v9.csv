@@ -1,0 +1,2 @@
+path,transitions,episodes,unique_start_indices,collision_rate,episode_collision_rate,completion_rate,done_count,max_lap_count,max_lap_time,state_dim,attempted_episodes,rejected_episodes
+data\expert\oschersleben_augmented_parts\11_weak_eps0p05_v9.npz,20532,3,3,0.0,0.0,1.0,3,2,68.58999999999818,110,3,0

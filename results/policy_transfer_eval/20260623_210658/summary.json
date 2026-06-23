@@ -1,0 +1,28 @@
+[
+  {
+    "policy": "handcraft",
+    "policy_path": "results\\irl_ddqn_comparison\\oschersleben_20260623_143629\\handcraft\\models\\best_lap_77.71_episode_1012.pt",
+    "track": "SOCHI",
+    "max_speed": 9.2,
+    "episodes": 100,
+    "success_rate": 0.0,
+    "collision_rate": 1.0,
+    "mean_lap_time": 19.38590000000046,
+    "median_lap_time": 18.970000000000166,
+    "best_success_lap_time": null,
+    "mean_lap_count": 0.0
+  },
+  {
+    "policy": "mlp",
+    "policy_path": "results\\irl_ddqn_comparison\\oschersleben_20260623_143629\\mlp\\models\\best_lap_73.59_episode_836.pt",
+    "track": "SOCHI",
+    "max_speed": 9.0,
+    "episodes": 100,
+    "success_rate": 0.98,
+    "collision_rate": 0.02,
+    "mean_lap_time": 118.17240000002398,
+    "median_lap_time": 119.98500000002448,
+    "best_success_lap_time": 117.35000000002313,
+    "mean_lap_count": 1.96
+  }
+]

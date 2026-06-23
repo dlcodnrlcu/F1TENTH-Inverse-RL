@@ -1,0 +1,2 @@
+path,transitions,episodes,unique_start_indices,collision_rate,episode_collision_rate,completion_rate,done_count,max_lap_count,max_lap_time,state_dim,attempted_episodes,rejected_episodes
+data\expert\oschersleben_augmented_parts\00_clean_v8.npz,22166,3,3,0.0,0.0,1.0,3,2,73.99000000000095,110,3,0

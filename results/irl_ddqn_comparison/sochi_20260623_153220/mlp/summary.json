@@ -1,0 +1,8 @@
+{
+  "reward_name": "mlp",
+  "episodes": 1000,
+  "seed": 20260623,
+  "fastlap": 139.24000000001834,
+  "best_model_path": "C:\\F1-Tenth-master\\results\\irl_ddqn_comparison\\sochi_20260623_165921\\mlp\\models\\best_lap_139.24_episode_986.pt",
+  "log_path": "C:\\F1-Tenth-master\\results\\irl_ddqn_comparison\\sochi_20260623_165921\\mlp\\train.csv"
+}
